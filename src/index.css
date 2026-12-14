@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --color-ivory: #F7F4EE;
+  --color-linen: #EFECE4;
+  --color-stone-card: #E8E5DC;
+  --color-stone-border: #DCD7CC;
+  --color-forest: #354C3C;
+  --color-forest-hover: #2C4032;
+  --color-forest-ink: #27382B;
+  --color-olive-muted: #5F665D;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Subtle paper-linen texture for editorial warmth */
+.bg-botanical-canvas {
+  background-color: #EFECE4;
+  background-image:
+    radial-gradient(circle at 12% 14%, rgba(53, 76, 60, 0.06) 0%, transparent 42%),
+    radial-gradient(circle at 88% 82%, rgba(168, 184, 160, 0.14) 0%, transparent 46%),
+    radial-gradient(circle at 50% 0%, rgba(255, 253, 248, 0.85) 0%, transparent 55%);
+}
+
+/* Editorial subtle marble background for e-book cover */
+.ebook-marble {
+  background-color: #F6F5F1;
+  background-image:
+    radial-gradient(ellipse at 20% 20%, rgba(212, 219, 210, 0.45) 0%, transparent 60%),
+    radial-gradient(ellipse at 85% 75%, rgba(188, 198, 185, 0.35) 0%, transparent 55%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.8) 0%, rgba(235, 236, 231, 0.5) 50%, rgba(249, 248, 244, 0.9) 100%);
+}

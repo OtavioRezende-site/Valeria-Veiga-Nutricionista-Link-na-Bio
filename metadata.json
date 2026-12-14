@@ -1,0 +1,6 @@
+{
+  "name": "Valéria Veiga — Nutricionista | Link na Bio",
+  "description": "Link na bio oficial de Valéria Veiga, Nutricionista Esportiva e Estética, especialista em Ortomolecular e Fitoterapia. Atendimento em Maricá/RJ e on-line.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
