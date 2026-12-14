@@ -15,7 +15,7 @@ export const bioConfig = {
   handle: '@valnutriveiga',
   profession: 'Nutricionista',
   award: 'Destaque Maricá 2025',
-  photoUrl: '/assets/aistudio/file_000000007a6c820e979b23d404539e5c_bc3ae7c7.png',
+  photoUrl: `${import.meta.env.BASE_URL}assets/aistudio/file_000000007a6c820e979b23d404539e5c_bc3ae7c7.png`,
   photoAlt: 'Valéria Veiga, nutricionista esportiva e estética, segurando uma tigela de frutas frescas',
 
   // Textos principais da página /bio

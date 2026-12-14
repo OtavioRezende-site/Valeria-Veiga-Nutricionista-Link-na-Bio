@@ -5,9 +5,21 @@ import path from 'path';
 import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
-  const siteOrigin = (process.env.VITE_SITE_URL || process.env.APP_URL || '').replace(/\/$/, '');
+  const githubOwner = process.env.GITHUB_REPOSITORY_OWNER;
+  const githubRepo = process.env.GITHUB_REPOSITORY?.split('/')[1];
+  const githubPagesUrl =
+    githubOwner && githubRepo
+      ? `https://${githubOwner.toLowerCase()}.github.io/${githubRepo}`
+      : '';
+  const siteOrigin = (
+    process.env.VITE_SITE_URL ||
+    githubPagesUrl ||
+    process.env.APP_URL ||
+    'https://otaviorezende-site.github.io/Valeria-Veiga-Nutricionista-Link-na-Bio'
+  ).replace(/\/$/, '');
 
   return {
+    base: './',
     plugins: [
       react(),
       tailwindcss(),
